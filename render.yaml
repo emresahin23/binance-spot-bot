@@ -1,0 +1,7 @@
+services:
+  - type: worker
+    name: binance-spot-breakout-bot
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: python binance_spot_breakout_bot.py
